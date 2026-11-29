@@ -1,7 +1,7 @@
 # Homebrew cask for the Akev desktop app (rendered by scripts/package-manifests.sh).
 cask "akev-desktop" do
-  version "0.1.2"
-  sha256 "47b1d4c3dc1996da397e01a9f520af7302fa454d8cdd382984a015e592344433"
+  version "0.1.3"
+  sha256 "34dd9085e71d576ccdd409425c80a5f5bd30362ed0ac0774943d183681f8752a"
 
   url "https://github.com/akevdev/akev/releases/download/v#{version}/Akev_#{version}_universal.dmg"
   name "Akev"
